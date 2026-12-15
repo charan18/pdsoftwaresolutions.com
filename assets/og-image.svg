@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="PD Software Solutions: Software for the job you keep doing by hand.">
+  <title>PD Software Solutions</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&amp;family=Public+Sans:wght@400;500;600&amp;display=swap');
+    .head { font-family: "Fraunces", Georgia, serif; font-size: 94px; font-weight: 400; letter-spacing: -2.4px; fill: #1a1814; }
+    .accent { fill: #b23f17; font-style: italic; }
+    .sans { font-family: "Public Sans", "Helvetica Neue", Arial, sans-serif; }
+  </style>
+
+  <rect width="1200" height="630" fill="#f4efe4"/>
+  <rect width="16" height="630" fill="#b23f17"/>
+
+  <!-- Monogram -->
+  <g transform="translate(96 68) scale(1.4167)">
+    <rect width="48" height="48" rx="10" fill="#b23f17"/>
+    <g transform="translate(-2.2 0)" fill="none" stroke="#fbf7ee" stroke-width="3.2" stroke-linejoin="round">
+      <path d="M10 36V12H16.5A5.5 5.5 0 0 1 16.5 23H12.5"/>
+      <path d="M27.5 36V12H30.5A12 12 0 0 1 30.5 36Z"/>
+    </g>
+  </g>
+
+  <!-- Studio name -->
+  <text class="sans" x="186" y="112" font-size="23" font-weight="600" letter-spacing="4.4" fill="#1a1814">PD SOFTWARE SOLUTIONS</text>
+
+  <!-- Headline -->
+  <text class="head" x="94" y="330">Software for the job</text>
+  <text class="head" x="94" y="428">you keep doing <tspan class="accent">by hand.</tspan></text>
+
+  <!-- Rule -->
+  <line x1="96" y1="486" x2="1124" y2="486" stroke="#c9bfa9" stroke-width="2"/>
+
+  <!-- Footer line -->
+  <text class="sans" x="96" y="542" font-size="25" font-weight="500" fill="#4c463c">SaaS &#183; Chatbots &#183; AI agents &#183; Websites &#183; Apps</text>
+  <text class="sans" x="1124" y="542" font-size="25" font-weight="600" fill="#b23f17" text-anchor="end">pdsoftwaresolutions.com</text>
+</svg>

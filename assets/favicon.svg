@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="PD Software Solutions">
+  <title>PD Software Solutions</title>
+  <rect width="48" height="48" rx="10" fill="#b23f17"/>
+  <g transform="translate(-2.2 0)" fill="none" stroke="#fbf7ee" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="butt">
+    <path d="M10 36V12H16.5A5.5 5.5 0 0 1 16.5 23H12.5"/>
+    <path d="M27.5 36V12H30.5A12 12 0 0 1 30.5 36Z"/>
+  </g>
+</svg>
