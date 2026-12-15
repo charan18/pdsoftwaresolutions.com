@@ -8,7 +8,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          curl -fsSL -A "Mozilla/5.0 (X11; Linux x86_64) Chrome/124" "https://tmpfiles.org/dl/1797350577.b38ff9dcfad0da02/wAAFriinCs5k/og-final.png" -o assets/og-image.png
+          UA="Mozilla/5.0 (X11; Linux x86_64) Chrome/124"
+          curl -fsSL -A "$UA" "https://tmpfiles.org/wAAFriinCs5k/og-final.png" -o /tmp/page.html
+          DL=$(grep -o 'https://tmpfiles.org/dl/[^"]*' /tmp/page.html | head -1)
+          echo "DL=$DL"
+          curl -fsSL -A "$UA" "$DL" -o assets/og-image.png
           echo "537b9ae6639149b826799ae5f721ee80fbadac2f9f9382aa1aebcad3e7a2b4b8  assets/og-image.png" | sha256sum -c -
           git config user.name "charan18"
           git config user.email "39772533+charan18@users.noreply.github.com"
